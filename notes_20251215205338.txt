@@ -1,0 +1,56 @@
+12.15 8:53 PM
+Kaam Mitra
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kaam Mitra | Find Skilled Workers Across India</title>
+<meta name="description" content="Kaam Mitra helps you find trusted plumbers, painters, mistri and skilled workers across India.">
+<meta name="keywords" content="plumber, painter, mistri, labour, kaam mitra, hire workers India"><style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+header {
+  background: linear-gradient(90deg, #0077ff, #00c6ff);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.hero {
+  background: url('https://cdn.pixabay.com/photo/2017/09/04/18/38/plumber-2715859_1280.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 { font-size: 3em; }
+.section { padding: 50px 20px; text-align: center; }
+.workers {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;
+}
+.worker-card {
+  background: white; border-radius: 10px; width: 250px; padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.worker-card img { width: 100%; border-radius: 10px; }
+.rating { color: #ffc107; }
+form {
+  max-width: 600px; margin: auto; background: #fff; padding: 30px;
+  border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+label { display:block; margin-top:15px; font-weight:500; }
+input, select, textarea {
+  width:100%; padding:10px; margin-top:5px;
+  border-radius:5px; border:1px solid #ccc;
+}
+button {
+  margin-top:20px; background:#0077ff; color:white
